@@ -3,14 +3,18 @@
 
 /** Ismingiz va guruhingizni yozing — bo‘sh qolsa, ko‘rsatilmaydi. */
 export const PRESENTER = {
-  name: "Odinaxon",
-  group: "Meliboyeva",
-  course: "Iqtisodiyot fanidan taqdimot",
+  name: "Meliboyeva Odina",
+  group: "85-25 I guruh",
+  university: "Farg‘ona davlat texnika universiteti",
+  faculty: "Ishlab chiqarishda boshqaruv fakulteti",
+  subject: "Iqtisodiyotda siyosat",
+  course: "«Iqtisodiyotda siyosat» fanidan taqdimot",
 }
 
-export type SectionId = "kirish" | "davlat" | "tarix" | "daromad" | "muzeylar" | "muammolar" | "taqqoslash" | "kelajak" | "xulosa"
+export type SectionId = "muqova" | "kirish" | "davlat" | "tarix" | "daromad" | "muzeylar" | "muammolar" | "taqqoslash" | "kelajak" | "xulosa"
 
 export const SECTIONS: { id: SectionId; label: string; latin: string }[] = [
+  { id: "muqova", label: "Muqova", latin: "Titulus" },
   { id: "kirish", label: "Kirish", latin: "Introitus" },
   { id: "davlat", label: "Davlat", latin: "Civitas" },
   { id: "tarix", label: "Tarix", latin: "Historia" },

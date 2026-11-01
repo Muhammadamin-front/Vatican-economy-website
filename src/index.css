@@ -544,3 +544,39 @@ html.lenis body {
     opacity: 1;
   }
 }
+
+/* ── Cover: typewriter caret and keys engraved line by line ───── */
+.cover-caret {
+  display: inline-block;
+  width: 0.06em;
+  height: 0.95em;
+  margin-left: 0.04em;
+  margin-right: -0.1em;
+  vertical-align: -0.12em;
+  background: var(--color-gilt);
+}
+.cover-caret--idle {
+  animation: caret-blink 1.05s steps(1) infinite;
+}
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+.cover-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: cover-draw 2.4s var(--ease-axis) forwards;
+}
+@keyframes cover-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cover-draw,
+  .cover-caret--idle {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}

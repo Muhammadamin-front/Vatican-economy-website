@@ -51,8 +51,7 @@ export function Hero() {
         <div className="flex items-center gap-3 text-muted" data-rev style={delay(600)}>
           <Keys className="size-8" />
           <p className="text-sm">
-            {PRESENTER.course} · 2026
-            {PRESENTER.name && <span className="text-hedge-deep"> · {PRESENTER.name}</span>}
+            {PRESENTER.course} · 2026 · <span className="text-hedge-deep">{PRESENTER.name}</span>, {PRESENTER.group}
           </p>
         </div>
       </div>
